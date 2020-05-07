@@ -69,3 +69,8 @@ _Note that the HTK is available for download with a license agreement from [here
 
 ## Main problem to investigate
 -   What kind of feature should we use to train the system?
+
+## Software
+Some potential software that we can use to implement HMM:
+- [HTK](http://htk.eng.cam.ac.uk/)
+- [hmmlearn](https://github.com/hmmlearn/hmmlearn) (Notice that this is only for unsupervised learning)
