@@ -21,3 +21,7 @@ Some of them are annotated as well.
 [Auslan Corpus](https://elar.soas.ac.uk/Collection/MPI55247)
 #### Caveats
 For most of the data, you would have to register for an account and request for access.
+
+### Random sources for further research...
+https://find.auslan.fyi/#%23lexis.fingerspell/0
+https://find.auslan.fyi/#%23fingerspelling/0
