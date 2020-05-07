@@ -74,3 +74,4 @@ _Note that the HTK is available for download with a license agreement from [here
 Some potential software that we can use to implement HMM:
 - [HTK](http://htk.eng.cam.ac.uk/)
 - [hmmlearn](https://github.com/hmmlearn/hmmlearn) (Notice that this is only for unsupervised learning)
+- [pomegranate](https://github.com/jmschrei/pomegranate)
