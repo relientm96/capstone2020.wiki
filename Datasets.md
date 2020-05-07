@@ -1,7 +1,15 @@
-#Datasets
+# Datasets
 
-##Sources
+## Sources
 
+### UCI Machine Learning Repository
+
+#### Links
 [UCI Machine Learning Repo](http://archive.ics.uci.edu/ml/datasets/Australian+Sign+Language+signs)
 
 [UCI Machine Learning Repo (high quality)](http://archive.ics.uci.edu/ml/datasets/Australian+Sign+Language+signs+%28High+Quality%29)
+
+#### Caveats
+Although both of these could be potentially useful, they are collected using gloves.
+Unless we could find a way to translate the data obtained from gloves to our own feature sets,
+we would not be able to use these data.
