@@ -15,7 +15,9 @@ Unless we could find a way to translate the data obtained from gloves to our own
 we would not be able to use these data.
 
 ### Auslan Corpus at Endangered Languages Archive
+There are a lot of videos created by ~100 signers.
+Some of them are annotated as well.
 #### Links
 [Auslan Corpus](https://elar.soas.ac.uk/Collection/MPI55247)
 #### Caveats
-To access the data, you would have to register for an account.
+For most of the data, you would have to register for an account and request for access.
