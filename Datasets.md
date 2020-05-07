@@ -13,3 +13,9 @@
 Although both of these could be potentially useful, they are collected using gloves.
 Unless we could find a way to translate the data obtained from gloves to our own feature sets,
 we would not be able to use these data.
+
+### Auslan Corpus at Endangered Languages Archive
+#### Links
+[Auslan Corpus](https://elar.soas.ac.uk/Collection/MPI55247)
+#### Caveats
+To access the data, you would have to register for an account.
